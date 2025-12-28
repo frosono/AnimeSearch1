@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeSearch | Las Mejores Apps para Ver Anime Gratis 2025</title>
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9123233287468178" crossorigin="anonymous"></script>
+    
+    <meta name="description" content="Descubre y filtra las mejores aplicaciones legales y gratuitas para ver tus animes favoritos en Android e iOS este 2025.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #ff6600;
+            --bg-dark: #0f0f0f;
+            --card-bg: #1a1a1a;
+            --text-light: #ffffff;
+            --text-gray: #b3b3b3;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(15,15,15,1)), url('https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 { font-size: 3rem; margin-bottom: 10px; text-transform: uppercase; }
+        header h1 span { color: var(--primary-color); }
+
+        .search-container {
+            max-width: 800px;
+            margin: -30px auto 40px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 15px 25px;
+            border-radius: 30px;
+            border: 1px solid #333;
+            background: var(--card-bg);
+            color: white;
+            font-size: 1.1rem;
+            outline: none;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+
+        .filter-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: #222;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .filter-btn.active, .filter-btn:hover { background: var(--primary-color); }
+
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .section-title { margin-bottom: 30px; border-left: 5px solid var(--primary-color); padding-left: 15px; }
+
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .app-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+
+        .app-card:hover { transform: translateY(-5px); border-color: var(--primary-color); }
+        .app-card.hidden { display: none; }
+
+        .app-image { 
+            height: 180px; 
+            width: 100%;
+            object-fit: cover;
+            border-bottom: 1px solid #333;
+        }
+
+        .app-info { padding: 20px; }
+        .category-tag { font-size: 0.7rem; color: var(--primary-color); font-weight: bold; text-transform: uppercase; margin-bottom: 5px; display: block; }
+        
+        .btn-download {
+            display: block; text-align: center; background: var(--primary-color); color: white;
+            text-decoration: none; padding: 10px; border-radius: 8px; margin-top: 15px; font-weight: bold;
+        }
+
+        .ad-space {
+            width: 100%; margin: 40px 0; text-align: center; background: #111; padding: 20px;
+            border: 1px dashed #444; color: #555; border-radius: 10px;
+        }
+
+        .faq-item { background: var(--card-bg); margin-bottom: 10px; border-radius: 8px; border: 1px solid #333; }
+        .faq-question { padding: 15px 20px; cursor: pointer; display: flex; justify-content: space-between; color: var(--primary-color); font-weight: bold; }
+        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: 0.3s ease; color: var(--text-gray); font-size: 0.9rem; }
+        .faq-item.active .faq-answer { padding: 15px 20px; max-height: 200px; border-top: 1px solid #333; }
+
+        footer { text-align: center; padding: 40px; background: #050505; color: var(--text-gray); font-size: 0.8rem; }
+        #privacyModal { display:none; position:fixed; z-index:10000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.95); overflow-y:auto; padding:20px; }
+    </style>
+</head>
+<body>
+
+    <div id="cookieBanner" style="display:none; position:fixed; bottom:0; left:0; width:100%; background:#1a1a1a; border-top:3px solid #ff6600; padding:20px; z-index:9999; box-shadow: 0 -5px 15px rgba(0,0,0,0.5);">
+        <div style="max-width:1200px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:15px; text-align:center;">
+            <p style="font-size:0.9rem; color:#fff; margin:0;">
+                Utilizamos cookies propias y de terceros para mejorar tu experiencia. Al navegar, aceptas nuestra <a href="#" onclick="openPrivacy()" style="color:#ff6600;">Política de Privacidad</a>.
+            </p>
+            <button onclick="acceptCookies()" style="background:#ff6600; color:white; border:none; padding:10px 25px; border-radius:25px; font-weight:bold; cursor:pointer;">Aceptar</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>Anime<span>Search</span></h1>
+        <p>Tu portal de confianza para encontrar apps oficiales de anime gratis.</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" class="search-bar" placeholder="Busca por nombre (ej. Crunchyroll)...">
+        <div class="filter-group">
+            <button class="filter-btn active" onclick="filterCategory('all', this)">Todos</button>
+            <button class="filter-btn" onclick="filterCategory('legal', this)">Streaming</button>
+            <button class="filter-btn" onclick="filterCategory('tv', this)">TV en Vivo</button>
+            <button class="filter-btn" onclick="filterCategory('clasicos', this)">Clásicos</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">Mejores Aplicaciones 2025</h2>
+        <div class="app-grid" id="appGrid">
+            
+            <div class="app-card" data-category="legal" data-name="crunchyroll">
+                <img src="https://play-lh.googleusercontent.com/9AzTe09q9X8Y_fPPlj9_K_m1Yx85N-K-U8m5L5O9C49vV8H-U_E9Y5G0V6V6" class="app-image" alt="Crunchyroll">
+                <div class="app-info">
+                    <span class="category-tag">Líder en Streaming</span>
+                    <h3>Crunchyroll</h3>
+                    <p>La mayor biblioteca legal. Ofrece simulcasts y episodios gratuitos con anuncios.</p>
+                    <a href="https://www.crunchyroll.com/" target="_blank" class="btn-download">Instalar</a>
+                </div>
+            </div>
+
+            <div class="app-card" data-category="tv" data-name="pluto tv">
+                <img src="https://play-lh.googleusercontent.com/V7R6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1" class="app-image" alt="Pluto TV">
+                <div class="app-info">
+                    <span class="category-tag">TV 24/7 / Sin Cuenta</span>
+                    <h3>Pluto TV</h3>
+                    <p>Canales temáticos dedicados exclusivamente al anime sin necesidad de registro.</p>
+                    <a href="https://pluto.tv/" target="_blank" class="btn-download">Instalar</a>
+                </div>
+            </div>
+
+            <div class="app-card" data-category="clasicos" data-name="retrocrush">
+                <img src="https://play-lh.googleusercontent.com/f8W_K3X-f_B6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7" class="app-image" alt="RetroCrush">
+                <div class="app-info">
+                    <span class="category-tag">Joyas de los 80s y 90s</span>
+                    <h3>RetroCrush</h3>
+                    <p>Especializada en clásicos que marcaron época. Legal y gratuita para fans retro.</p>
+                    <a href="https://www.retrocrush.tv/" target="_blank" class="btn-download">Instalar</a>
+                </div>
+            </div>
+
+            <div class="app-card" data-category="legal" data-name="viX">
+                <img src="https://play-lh.googleusercontent.com/6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1Z6U8F4C6" class="app-image" alt="ViX">
+                <div class="app-info">
+                    <span class="category-tag">Doblaje Latino</span>
+                    <h3>ViX</h3>
+                    <p>Plataforma con una sección gratuita de anime con excelente doblaje al español latino.</p>
+                    <a href="https://vix.com/" target="_blank" class="btn-download">Instalar</a>
+                </div>
+            </div>
+
+            <div class="app-card" data-category="tv" data-name="rakuten tv">
+                <img src="https://play-lh.googleusercontent.com/Z6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1Z6U8F4C6X9S7U1F_B_R1" class="app-image" alt="Rakuten TV">
+                <div class="app-info">
+                    <span class="category-tag">Cine y Series</span>
+                    <h3>Rakuten TV</h3>
+                    <p>Sección "FREE" con películas de anime y canales en directo sin suscripción.</p>
+                    <a href="https://rakuten.tv/" target="_blank" class="btn-download">Instalar</a>
+                </div>
+            </div>
+
+            <div class="app-card" data-category="legal" data-name="hidive">
+                <img src="https://play-lh.googleusercontent.com/HIDIVE_APP_LOGO" class="app-image" alt="HIDIVE">
+                <div class="app-info">
+                    <span class="category-tag">Contenido Exclusivo</span>
+                    <h3>HIDIVE</h3>
+                    <p>Aunque es de pago, ofrece una selección de episodios gratuitos para nuevos usuarios.</p>
+                    <a href="https://www.hidive.com/" target="_blank" class="btn-download">Instalar</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="ad-space">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-9123233287468178"
+                 data-ad-slot="BLOQUE_CENTRAL" 
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <h2 class="section-title">Preguntas Frecuentes (FAQ)</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">¿Es legal ver anime gratis en estas apps? <span>+</span></div>
+                <div class="faq-answer">Sí. Todas estas plataformas pagan licencias oficiales a los estudios. Se financian mediante anuncios para que tú no pagues nada.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">¿Necesito una tarjeta de crédito? <span>+</span></div>
+                <div class="faq-answer">No para el contenido gratuito. Solo las versiones premium solicitan métodos de pago.</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="privacyModal">
+        <div style="background:var(--card-bg); max-width:800px; margin:40px auto; padding:30px; border-radius:15px; border:1px solid #333;">
+            <h2 style="color:var(--primary-color);">Política de Privacidad</h2>
+            <div style="color:var(--text-gray); font-size:0.9rem; margin-top:15px;">
+                <p>Este sitio utiliza Google AdSense. Google utiliza cookies para mostrar anuncios basados en visitas anteriores.</p><br>
+                <p>Usted puede gestionar sus preferencias desde la configuración de su navegador.</p>
+            </div>
+            <button onclick="closePrivacy()" style="margin-top:20px; background:var(--primary-color); border:none; padding:10px 20px; color:white; cursor:pointer; border-radius:5px;">Cerrar</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 AnimeSearch - <a href="#" onclick="openPrivacy()" style="color:var(--primary-color); text-decoration:none;">Privacidad y Cookies</a></p>
+    </footer>
+
+    <script>
+        // Búsqueda en tiempo real
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            let filter = this.value.toLowerCase();
+            document.querySelectorAll('.app-card').forEach(card => {
+                let name = card.getAttribute('data-name');
+                card.classList.toggle('hidden', !name.includes(filter));
+            });
+        });
+
+        // Filtrado por botones
+        function filterCategory(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.app-card').forEach(card => {
+                let cat = card.getAttribute('data-category');
+                card.classList.toggle('hidden', category !== 'all' && !cat.includes(category));
+            });
+        }
+
+        // Acordeón FAQ
+        function toggleFAQ(element) { element.parentElement.classList.toggle('active'); }
+
+        // Gestión de Cookies
+        window.onload = function() { if (!localStorage.getItem('cookiesAceptadas')) { document.getElementById('cookieBanner').style.display = 'block'; } }
+        function acceptCookies() { localStorage.setItem('cookiesAceptadas', 'true'); document.getElementById('cookieBanner').style.display = 'none'; }
+        function openPrivacy() { document.getElementById('privacyModal').style.display = 'block'; }
+        function closePrivacy() { document.getElementById('privacyModal').style.display = 'none'; }
+    </script>
+</body>
+</html>
